@@ -83,11 +83,22 @@
         if (!nav || !nav.length) return '';
         var items = nav.map(function (item) {
             var href = resolveNavHref(item);
-            var cls = 'main-nav-link' + (isNavActive(href) ? ' active' : '');
-            return '<div class="main-nav-item">' +
+            var childActive = false;
+            var children = item.children && item.children.length
+                ? '<div class="main-nav-submenu">' + item.children.map(function (child) {
+                    var chref = resolveNavHref(child);
+                    var on = isNavActive(chref);
+                    if (on) childActive = true;
+                    var ccls = 'main-nav-submenu-link' + (on ? ' active' : '');
+                    return '<a class="' + ccls + '" href="' + escAttr(chref) + '">' +
+                        escAttr(child.label) + '</a>';
+                }).join('') + '</div>'
+                : '';
+            var cls = 'main-nav-link' + (isNavActive(href) || childActive ? ' active' : '');
+            return '<div class="main-nav-item' + (children ? ' has-submenu' : '') + '">' +
                 '<a class="' + cls + '" href="' + escAttr(href) + '">' +
                 escAttr(item.label) +
-                '</a></div>';
+                '</a>' + children + '</div>';
         }).join('');
         return '<nav class="main-nav" id="main-nav" aria-label="Main navigation">' + items + '</nav>';
     }

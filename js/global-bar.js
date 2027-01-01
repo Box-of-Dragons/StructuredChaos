@@ -22,6 +22,7 @@
         { id: 'box-of-dragons',   label: 'Box of Dragons',   href: 'https://boxofdragons.structuredchaos.dev/' },
         { id: 'knitstitch',       label: 'KnitStitch',       href: 'https://knitstitch.structuredchaos.dev/' },
         { id: 'jsketcher',        label: 'JSketcher',        href: 'https://jsketcher.structuredchaos.dev/' },
+        { id: 'bollocks',         label: 'BOLLOCKS',         href: 'https://bollocks.structuredchaos.dev/' },
         { id: 'account',          label: 'Login',            href: 'https://auth.structuredchaos.dev/', align: 'right' }
     ];
 
@@ -33,6 +34,7 @@
         'box-of-dragons':   'http://boxofdragons.ddev.site',
         'knitstitch':       'http://localhost:5173',
         'jsketcher':        'http://localhost:3001',
+        'bollocks':         'http://localhost:8931',
         'account':          'http://localhost:3000'
     };
 
@@ -56,6 +58,7 @@
         if (host.indexOf('boxofdragons') === 0) return 'box-of-dragons';
         if (host.indexOf('knitstitch') === 0) return 'knitstitch';
         if (host.indexOf('jsketcher') === 0) return 'jsketcher';
+        if (host.indexOf('bollocks') === 0) return 'bollocks';
         if (host.indexOf('auth') === 0 || host.indexOf('www.auth') === 0) return 'account';
         return '';
     }

@@ -406,8 +406,11 @@ td {
     gap: 24px;
 }
 
+/* overflow must stay visible while expanded or absolute-positioned nav
+   submenus get clipped inside the 96px content box — the collapsed state
+   restores overflow:hidden so the collapse transition still clips. */
 .site-header__content {
-    overflow: hidden;
+    overflow: visible;
     max-height: 96px;
     transition: opacity 160ms ease, transform 180ms ease, max-height 180ms ease, min-height 180ms ease;
 }
@@ -514,6 +517,10 @@ td {
     opacity: 1;
 }
 
+.main-nav-submenu-link.active {
+    color: var(--primary);
+}
+
 .header-project-links {
     display: flex;
     align-items: center;
@@ -581,6 +588,7 @@ td {
 }
 
 .site-header--collapsed .site-header__content {
+    overflow: hidden;
     max-height: 0;
     min-height: 0;
     opacity: 0;

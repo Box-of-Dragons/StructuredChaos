@@ -92,7 +92,7 @@ Subdomain sites load it from the same origin as `global-bar.js` (localhost:4000 
 | Field | Required | Description |
 | --- | --- | --- |
 | `brand` | yes | The `h1` brand text (rendered in the brand font) |
-| `nav` | no | Array of `{ label, href }` items. Omit to render a header with no nav. |
+| `nav` | no | Array of `{ label, href }` items. Omit to render a header with no nav. An item may carry `children: [{ label, href }]` — rendered as a `.main-nav-submenu` dropdown under the parent (chevron marker, hover/focus reveal; on small screens the children sit indented inside the hamburger menu). A parent shows active when a child is current. |
 | `nav[].localHref` | no | Local-dev URL override for a nav item. Used on `localhost`, `127.0.0.1`, and `*.ddev.site`. |
 | `nav[].liveHref` | no | Production URL override for a nav item. |
 | `github` | no | GitHub repo URL. Omit to hide the GitHub link. |
