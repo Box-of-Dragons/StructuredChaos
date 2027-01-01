@@ -514,6 +514,10 @@ td {
     opacity: 1;
 }
 
+.main-nav-submenu-link.active {
+    color: var(--primary);
+}
+
 .header-project-links {
     display: flex;
     align-items: center;
