@@ -67,6 +67,8 @@
         el.textContent = buildVersionText(window.BUILD_INFO);
     }
 
+    window.updateSiteFooterVersion = updateVersion;
+
     function loadBuildInfo(src) {
         if (!src || window.BUILD_INFO) {
             updateVersion();
