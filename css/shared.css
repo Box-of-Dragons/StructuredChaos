@@ -1641,6 +1641,13 @@ select:focus {
         display: flex;
     }
 
+    /* __content is capped at 96px for the collapse transition; an open
+       mobile nav is taller — let the header grow or the menu spills
+       transparently over the page. */
+    .site-header--nav-open .site-header__content {
+        max-height: none;
+    }
+
     .main-nav-link {
         width: 100%;
         min-height: 44px;
