@@ -84,7 +84,7 @@
     /* Typography */
     --font-body: "Open Sans", sans-serif;
     --font-heading: "Open Sans", sans-serif;
-    --font-brand: "Open Sans", sans-serif;
+    --font-brand: "PT Sans Narrow", sans-serif;
     --type-h1: clamp(30px, 4vw, 42px);
     --type-h2: 28px;
     --type-h3: 25px;

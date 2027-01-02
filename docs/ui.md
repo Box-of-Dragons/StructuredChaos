@@ -131,7 +131,7 @@ All family sites share the same CSS custom properties at `:root`. `css/shared.cs
 | --- | --- |
 | `--font-body` | Open Sans |
 | `--font-heading` | Open Sans |
-| `--font-brand` | Open Sans |
+| `--font-brand` | PT Sans Narrow |
 
 ### Shared utility tokens
 
