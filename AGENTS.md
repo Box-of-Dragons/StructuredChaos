@@ -69,7 +69,6 @@ When changing a token or component in `css/shared.css`, every site picks it up o
 - `js/global-bar.js` — shared site switcher bar
 - `js/site-header.js` — shared site header (brand, nav, project links)
 - `docs/ui.md` — canonical UI reference for the family
-- `docs/git-rules.md` — canonical git rules for the family
 - `scripts/family-release.mjs` — canonical release planner (conventional-commit versioning, shared by all family repos)
 - `.github/workflows/family-release.yml` — reusable release workflow (plan → tag → GitHub Release); family repos call it via thin `release.yml` callers
 - `.github/workflows/family-pr.yml` — reusable PR-to-dev workflow (conventional title + commit-title body, optional squash merge); family repos call it via thin `pr.yml` callers
@@ -98,4 +97,4 @@ The deploy secrets for this repo are `PROD_USER=structuredchaos` and `PROD_PATH=
 
 ## Git Conventions
 
-This project uses Conventional Commits. See [docs/git-rules.md](docs/git-rules.md) for the full format, version bump rules, scopes, and tagging guidance. This file is the canonical source for all Structured Chaos family repos.
+This project uses Conventional Commits. See [git-rules.md](../../ops/global/git-rules.md) in the private `ops` repo (sibling of `Web` on the coding share) for the full format, version bump rules, scopes, and tagging guidance. That file is the canonical source for all Structured Chaos family repos.
