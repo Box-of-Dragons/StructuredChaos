@@ -45,7 +45,7 @@ Renders the site switcher links into a placeholder element. Detects local dev an
 <script src="/js/global-bar.js" defer></script>
 ```
 
-**`data-active`** — the id of the current site (`structured-chaos`, `box-of-dragons`, `knitstitch`, `jsketcher`). If omitted, the active site is detected from the hostname.
+**`data-active`** — the id of the current site (`structured-chaos`, `box-of-dragons`, `knitstitch`, `bollocks`, `account`). If omitted, the active site is detected from the hostname.
 
 **Local dev detection** — when running on `localhost`, `127.0.0.1`, or `*.ddev.site`, the bar links to local dev URLs instead of production. The active site always links to `/` (current origin root) so port shifts don't break it.
 
@@ -56,7 +56,7 @@ Renders the site switcher links into a placeholder element. Detects local dev an
 | `structured-chaos` | `http://localhost:4000` | `https://structuredchaos.dev/` |
 | `box-of-dragons` | `http://boxofdragons.ddev.site` | `https://boxofdragons.structuredchaos.dev/` |
 | `knitstitch` | `http://localhost:5173` | `https://knitstitch.structuredchaos.dev/` |
-| `jsketcher` | `http://localhost:3001` | `https://jsketcher.structuredchaos.dev/` |
+| `bollocks` | `http://localhost:8931` | `https://bollocks.structuredchaos.dev/` |
 | `account` / `Login` | `http://localhost:3000` | `https://auth.structuredchaos.dev/` |
 
 **Adding a new site to the bar:** edit the `SITES` array at the top of `js/global-bar.js`. Add the local dev URL to `LOCAL_HREFS` if the site has a local dev server. Every subdomain picks up the change on next load — no per-site edits needed.
@@ -114,7 +114,6 @@ All family sites share the same CSS custom properties at `:root`. `css/shared.cs
 | `css/site.css` | StructuredChaos-specific styles |
 | `web/css/site.css` | BoxOfDragons-specific styles |
 | `public/css/app.css` | KnitStitch app-specific styles |
-| `web/css/site-shell.css` | JSketcher app-layout styles only |
 
 ### Core tokens
 
@@ -334,11 +333,3 @@ Prefer generic element selectors for common semantic elements. Class-qualified s
 - Uses both `global-bar.js` and `site-header.js` via the inline loader script in `public/pages/partials/header.html`
 - Loads `css/shared.css` from StructuredChaos, then `public/css/app.css`
 - Has additional app-specific styles (ribbon bars, canvas, sketch tools) not shared with other sites
-
-### JSketcher
-
-- Browser-only CAD app served locally by webpack-dev-server on `http://localhost:3001`
-- Production is static output from `dist/`; in CloudPanel use a static site/document-root deployment, not a Node app
-- Uses both `global-bar.js` and `site-header.js` from StructuredChaos via the inline local/live loader
-- `web/css/site-shell.css` and `dist/css/site-shell.css` only contain JSketcher page-layout rules; global chrome styling remains in `css/shared.css`
-- `web/js/shared-shell-fallback.js` renders matching shared-class fallback markup only if the shared scripts fail to load

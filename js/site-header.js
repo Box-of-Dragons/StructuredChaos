@@ -18,7 +18,7 @@
  *     nav:    [                                    // optional — nav items
  *       { label: 'Home', href: '/' },
  *       { label: 'ReadMe', href: '/readme.html' },
- *       { label: 'CAD', localHref: 'http://localhost:3000/', liveHref: 'https://jsketcher.structuredchaos.dev/' }
+ *       { label: 'About', localHref: 'http://localhost:5173/about', liveHref: 'https://knitstitch.structuredchaos.dev/about' }
  *     ],
  *     github: 'https://github.com/Box-of-Dragons/KnitStitch',  // optional
  *     gitlab: 'https://gitlab.com/structured-chaos/KnitStitch'  // optional
