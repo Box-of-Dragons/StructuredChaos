@@ -17,7 +17,6 @@ The umbrella site for the Structured Chaos family of projects, served at the roo
 | --- | --- | --- |
 | Box of Dragons | `BoxOfDragons` | PHP, PDO, MySQL |
 | KnitStitch Grid | `KnitStitch` | Vite, Konva.js, SolveSpace WASM |
-| JSketcher | `JSketcher` | Static browser CAD app, WebGL, WebAssembly |
 | Account service | `better-auth` | Next.js, Better Auth |
 
 ## Repository structure
