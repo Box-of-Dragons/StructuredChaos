@@ -16,6 +16,10 @@
  * next load — no per-repo edits needed.
  */
 
+/* Family webfonts — loaded here once so every site gets the brand/heading
+   faces without per-repo <link> tags. Keep in sync with --font-brand/--font-heading. */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap');
+
 /* ==========================================================================
    1. Design Tokens
    ========================================================================== */

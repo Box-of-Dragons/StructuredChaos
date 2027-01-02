@@ -133,6 +133,8 @@ All family sites share the same CSS custom properties at `:root`. `css/shared.cs
 | `--font-heading` | Open Sans |
 | `--font-brand` | Barlow Condensed |
 
+The faces themselves are loaded by an `@import` at the top of `css/shared.css` — family pages must not add their own font `<link>` tags; sites that need a different face override the token, not the import.
+
 ### Shared utility tokens
 
 | Token | Purpose |
