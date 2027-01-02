@@ -72,7 +72,7 @@ The KnitStitch WASM solver is built from a fork of SolveSpace compiled with Emsc
 The shared chrome and this site use two families, served from Google Fonts:
 
 - [Open Sans](https://fonts.google.com/specimen/Open+Sans) — body and heading font. License: OFL 1.1.
-- [PT Sans Narrow](https://fonts.google.com/specimen/PT+Sans+Narrow) — narrow brand font. License: OFL 1.1.
+- [Barlow Condensed](https://fonts.google.com/specimen/Barlow+Condensed) — condensed brand font. License: OFL 1.1.
 
 Dancing Script and Playfair Display remain credited in the per-site
 lists above until their font imports are cleaned up — they are still
