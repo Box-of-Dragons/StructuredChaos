@@ -130,8 +130,8 @@ All family sites share the same CSS custom properties at `:root`. `css/shared.cs
 | Token | Font |
 | --- | --- |
 | `--font-body` | Open Sans |
-| `--font-heading` | Playfair Display |
-| `--font-brand` | Dancing Script |
+| `--font-heading` | Open Sans |
+| `--font-brand` | Open Sans |
 
 ### Shared utility tokens
 

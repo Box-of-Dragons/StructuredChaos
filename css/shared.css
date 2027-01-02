@@ -83,8 +83,8 @@
 
     /* Typography */
     --font-body: "Open Sans", sans-serif;
-    --font-heading: "Playfair Display", serif;
-    --font-brand: "Dancing Script", cursive;
+    --font-heading: "Open Sans", sans-serif;
+    --font-brand: "Open Sans", sans-serif;
     --type-h1: clamp(30px, 4vw, 42px);
     --type-h2: 28px;
     --type-h3: 25px;
@@ -425,6 +425,7 @@ td {
     color: var(--body-dark);
     font-family: var(--font-brand);
     font-size: clamp(30px, 4vw, 48px);
+    font-weight: 700;
     line-height: 0.95;
     white-space: nowrap;
 }
@@ -1461,23 +1462,23 @@ select:focus {
 
 @media (max-width: 740px) {
     .shell {
-        width: min(100% - 28px);
+        width: min(100% - 16px);
     }
 
     .home-main {
-        padding: 40px 0 60px;
+        padding: 28px 0 44px;
     }
 
     .home-hero {
-        min-height: 300px;
+        min-height: 220px;
     }
 
     .home-hero-inner {
-        padding: 24px 0;
+        padding: 20px 0;
     }
 
     .home-intro {
-        margin-bottom: 36px;
+        margin-bottom: 24px;
     }
 
     .home-project-grid {
@@ -1485,11 +1486,13 @@ select:focus {
     }
 
     .page-subheader {
-        padding-top: 28px;
+        padding-top: 20px;
+        margin-bottom: 10px;
     }
 
     .page-subheader-inner {
-        padding: 18px 20px;
+        padding: 14px 16px;
+        border-radius: 4px;
     }
 
     /* Global bar: hamburger on the left, current-site label, Login on
@@ -1708,7 +1711,16 @@ select:focus {
 
     .container {
         position: static;
-        padding: 22px;
+        padding: 12px;
+        border-radius: 4px;
+    }
+
+    .panel {
+        border-radius: 4px;
+    }
+
+    .panel--padded {
+        padding: 14px 16px;
     }
 
     .footer-row {
